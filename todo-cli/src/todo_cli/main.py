@@ -10,7 +10,7 @@ from .services.task_service import TaskService
 from .cli import commands
 
 
-# Global service instance (in-memory, resets each run)
+# Global service instance (persists to ~/.todo-cli/tasks.json)
 _service = TaskService()
 
 
